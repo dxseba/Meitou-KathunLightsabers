@@ -12,6 +12,7 @@ public sealed class KathunLightsabersMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var config = ReadConfig(context);
         var catalog = new SaberCatalog(config, context.Log);
         if (config.Light) SaberLamps.Patch(context);

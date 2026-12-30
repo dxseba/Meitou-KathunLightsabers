@@ -1,0 +1,7 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "CharacterFeed.DrawKey not found: sabers give no light"
+msgstr "Оригинальное название: DrawKey Not Found: Sabers Give No Light"
